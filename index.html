@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>RetroVerse</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#0d0d0d;
+color:white;
+}
+
+header{
+background:linear-gradient(90deg,#7b2ff7,#f107a3);
+padding:25px;
+text-align:center;
+font-size:32px;
+font-weight:bold;
+}
+
+.search{
+padding:20px;
+}
+
+.search input{
+width:100%;
+padding:15px;
+border:none;
+border-radius:15px;
+font-size:18px;
+}
+
+h2{
+padding:20px;
+}
+
+.consoles{
+display:flex;
+overflow-x:auto;
+padding:0 20px 20px;
+gap:10px;
+}
+
+.console{
+background:#222;
+padding:15px 25px;
+border-radius:15px;
+white-space:nowrap;
+cursor:pointer;
+transition:.3s;
+}
+
+.console:hover{
+background:#7b2ff7;
+}
+
+.games{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+padding:20px;
+}
+
+.card{
+background:#222;
+border-radius:20px;
+overflow:hidden;
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.card h3{
+padding:15px;
+text-align:center;
+}
+
+nav{
+position:fixed;
+bottom:0;
+width:100%;
+background:#111;
+display:flex;
+justify-content:space-around;
+padding:15px;
+}
+
+nav button{
+background:none;
+border:none;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+🎮 RetroVerse
+</header>
+
+<div class="search">
+<input type="text" placeholder="Pesquisar jogo...">
+</div>
+
+<h2>Consoles</h2>
+
+<div class="consoles">
+
+<div class="console">NES</div>
+<div class="console">SNES</div>
+<div class="console">Mega Drive</div>
+<div class="console">Game Boy</div>
+<div class="console">PlayStation</div>
+
+</div>
+
+<h2>Jogos Recentes</h2>
+
+<div class="games">
+
+<div class="card">
+<img src="https://via.placeholder.com/300x180">
+<h3>Super Mario</h3>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/300x180">
+<h3>Sonic</h3>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/300x180">
+<h3>Donkey Kong</h3>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/300x180">
+<h3>Street Fighter</h3>
+</div>
+
+</div>
+
+<nav>
+
+<button>🏠 Início</button>
+
+<button>🎮 Biblioteca</button>
+
+<button>❤️ Favoritos</button>
+
+<button>⚙️ Config.</button>
+
+</nav>
+
+</body>
+</html>
